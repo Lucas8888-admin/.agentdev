@@ -32,7 +32,7 @@ function tokenizeCJK(text: string): string[] {
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '.agentdev',
+  title: 'agentdev',
   titleTemplate: ':title · 授权与合规',
   description: 'AGPL-3.0 授权条款、合规判定、中国判例、模板与工具的中文文档集',
   base: BASE,

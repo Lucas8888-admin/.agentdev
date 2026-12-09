@@ -45,6 +45,14 @@ jobs:
           DOCS_ORIGIN: https://${{ github.repository_owner }}.github.io
         run: npm run docs:build
 
+      - name: Custom domain
+        if: env.DOCS_CNAME != ''
+        env:
+          DOCS_CNAME: ${{ vars.DOCS_CNAME }}
+        run: |
+          echo "$DOCS_CNAME" > .vitepress/dist/CNAME
+          cat .vitepress/dist/CNAME
+
       - name: Report size
         run: |
           echo "pages: $(find .vitepress/dist -name '*.html' | wc -l)"
