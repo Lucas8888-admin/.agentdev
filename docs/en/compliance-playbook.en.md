@@ -120,13 +120,13 @@ Place in "About", "Legal", or the footer — **must be prominent**:
 ```markdown
 ## Open Source License
 
-This service is built on .agentdev, licensed under the GNU Affero General
+This service is built on agentdev, licensed under the GNU Affero General
 Public License v3.0.
 
 In accordance with AGPL-3.0 Section 13, the complete Corresponding Source
 of this service is available here:
 
-- Source download: https://example.com/source/.agentdev-<version>.tar.gz
+- Source download: https://example.com/source/agentdev-<version>.tar.gz
 - Build instructions: https://example.com/source/BUILD.md
 - Full license text: https://example.com/source/LICENSE
 
@@ -164,7 +164,7 @@ THIS PROGRAM IS DISTRIBUTED WITHOUT ANY WARRANTY.
 - Date:
 - Assessed by:
 - Product/service:
-- Component: .agentdev <version> <commit>
+- Component: agentdev <version> <commit>
 - Usage: [ ] internal [ ] distribute binaries [ ] SaaS [ ] embedded in closed product
 - Modified: [ ] no [ ] yes (see CHANGES.md)
 - Architecture: [ ] separate process [ ] dynamic link [ ] static link [ ] same executable
@@ -195,12 +195,12 @@ three months.
 ## Six common violations
 
 ### 1. Public image, no source
-> Pushed a Docker image to a public registry, README mentions .agentdev, no source.
+> Pushed a Docker image to a public registry, README mentions agentdev, no source.
 
 Violates Section 6. Remedy: attach a source download link per image tag.
 
 ### 2. SaaS with only a passing mention in docs
-> Product docs mention "uses open source .agentdev" but provide no source.
+> Product docs mention "uses open source agentdev" but provide no source.
 
 Violates Section 13. "Prominent" is required; a buried doc line is not.
 

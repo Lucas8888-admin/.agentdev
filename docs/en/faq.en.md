@@ -1,6 +1,6 @@
 # FAQ (English)
 
-> Not legal advice. The authoritative text is [LICENSE](../../LICENSE).
+> Not legal advice. The authoritative text is [LICENSE](../agpl-text.md).
 > Full 70-question Chinese FAQ: [../faq.md](../faq.md).
 
 ## Basics
@@ -247,7 +247,7 @@ No, unless you buy a commercial license.
 **Must I rename a fork?**
 If you distribute it, yes — use a non-confusing name. See [TRADEMARK.md](../../TRADEMARK.md).
 
-**Can I write "based on .agentdev" in my README?**
+**Can I write "based on agentdev" in my README?**
 Yes, that is encouraged. Factual references are permitted.
 
 **Can I bundle it into my commercial distribution?**
@@ -293,4 +293,4 @@ code during training, AGPL still applies.
 
 **Is this FAQ legal advice?**
 No. It is engineering guidance. For material commercial stakes, consult a lawyer
-and rely on the English text in [LICENSE](../../LICENSE).
+and rely on the English text in [LICENSE](../agpl-text.md).

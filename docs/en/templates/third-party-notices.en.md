@@ -3,7 +3,7 @@
 > Ship with the distributed artifact. Suggested filename: `THIRD_PARTY_NOTICES.md`
 > or `NOTICE`.
 
-```markdown
+````markdown
 # Third-Party Notices
 
 This product includes the following third-party open source components. Copyright in
@@ -12,7 +12,7 @@ license terms.
 
 ---
 
-## 1. .agentdev
+## 1. agentdev
 
 - **Version**:
 - **License**: GNU Affero General Public License v3.0
@@ -56,7 +56,7 @@ Section 13, the complete Corresponding Source is available at: <URL>
 
 | Component | Version | License | Modified |
 |---|---|---|---|
-| .agentdev | | AGPL-3.0 | |
+| agentdev | | AGPL-3.0 | |
 | | | MIT | |
 | | | Apache-2.0 | |
 
@@ -68,7 +68,7 @@ Section 13, the complete Corresponding Source is available at: <URL>
 - Full license texts appear above.
 - The complete component inventory (SBOM) is in `sbom.json`.
 - This product is distributed WITHOUT ANY WARRANTY; see each component's license.
-```
+````
 
 ## Generation
 

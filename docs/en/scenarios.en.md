@@ -201,7 +201,7 @@ the corporate contributor process.
 
 **G5. Fork and keep the original name.** ❌ Trademark violation.
 
-**G6. Writing "based on .agentdev" in my README.** ✅ Allowed and encouraged.
+**G6. Writing "based on agentdev" in my README.** ✅ Allowed and encouraged.
 
 **G7. Bundling it into my commercial distribution.** ✅ Allowed, with full distribution
 obligations.

@@ -132,11 +132,11 @@
 ```markdown
 ## 开源许可
 
-本服务基于 .agentdev 构建，该项目以 GNU Affero General Public License v3.0 授权。
+本服务基于 agentdev 构建，该项目以 GNU Affero General Public License v3.0 授权。
 
 依据 AGPL-3.0 第 13 条，本服务的完整对应源代码可在此获取：
 
-- 源码下载：https://example.com/source/.agentdev-<版本>.tar.gz
+- 源码下载：https://example.com/source/agentdev-<版本>.tar.gz
 - 构建说明：https://example.com/source/BUILD.md
 - 许可证全文：https://example.com/source/LICENSE
 
@@ -173,7 +173,7 @@
 - 判定日期：
 - 判定人：
 - 涉及产品/服务：
-- 使用的开源组件：.agentdev <版本> <提交哈希>
+- 使用的开源组件：agentdev <版本> <提交哈希>
 - 使用方式：□ 内部使用  □ 分发二进制  □ SaaS 对外  □ 集成进闭源产品
 - 是否修改：□ 否  □ 是（修改说明见附件）
 - 架构判定：□ 独立进程  □ 动态链接  □ 静态链接  □ 同一可执行文件
@@ -208,7 +208,7 @@
 
 ### 场景一：镜像仓库忘了给源码
 
-> 团队把服务打成 Docker 镜像推到公开 registry，README 里写了「基于 .agentdev」，但没提供源码。
+> 团队把服务打成 Docker 镜像推到公开 registry，README 里写了「基于 agentdev」，但没提供源码。
 
 **违反**：第 6 条。
 **后果**：任何人可要求提供源码；拒绝则授权终止，继续使用构成侵权。
@@ -216,7 +216,7 @@
 
 ### 场景二：SaaS 只在文档里提了一句
 
-> 产品文档深处写了「本产品使用开源软件 .agentdev」，但没给源码。
+> 产品文档深处写了「本产品使用开源软件 agentdev」，但没给源码。
 
 **违反**：第 13 条。要求是「显著地提供获取机会」，藏在文档深处不构成显著。
 **修正**：在登录页页脚、或「关于」页显著位置提供源码链接。

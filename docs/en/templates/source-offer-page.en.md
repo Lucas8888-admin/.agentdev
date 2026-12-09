@@ -6,7 +6,7 @@
 ```markdown
 ## Open Source License
 
-This service is built on .agentdev, licensed under the
+This service is built on agentdev, licensed under the
 [GNU Affero General Public License v3.0](<license link>).
 
 In accordance with AGPL-3.0 Section 13, the complete Corresponding Source of this

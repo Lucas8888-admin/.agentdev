@@ -4,7 +4,7 @@
 
 **代码是开源的，名称不是。**
 
-[LICENSE](LICENSE) 中的 AGPL-3.0 授予你对**代码**的广泛权利，但**不授予**任何关于项目名称、标识、Logo、图标、域名、社交账号或视觉识别系统的权利。著作权与商标权相互独立，代码开源不等于品牌开放。
+[LICENSE](docs/agpl-text.md) 中的 AGPL-3.0 授予你对**代码**的广泛权利，但**不授予**任何关于项目名称、标识、Logo、图标、域名、社交账号或视觉识别系统的权利。著作权与商标权相互独立，代码开源不等于品牌开放。
 
 这一条不是抠字眼。如果任何人都能把改过的代码挂上原名分发，用户就无法判断自己拿到的是官方版本还是被植入后门的版本 —— 损害的最终是使用者。
 
@@ -51,7 +51,7 @@
 
 ### 命名你的分发版
 
-- ❌ 把 fork 命名为 `.agentdev-pro`、`.agentdev-plus`、`my-.agentdev`
+- ❌ 把 fork 命名为 `agentdev-pro`、`agentdev-plus`、`my-agentdev`
 - ❌ 用本项目名称命名你的 Docker 镜像、Helm Chart、deb/rpm 包、npm/PyPI 包
 - ❌ 用本项目名称命名你的云服务、SaaS 产品、App
 
@@ -65,13 +65,13 @@
 ### 暗示背书
 
 - ❌ 「官方推荐」「官方认证」「官方合作」
-- ❌ 「.agentdev 企业版」（未经授权）
+- ❌ 「agentdev 企业版」（未经授权）
 - ❌ 在产品页使用官方 Logo 或视觉风格
 - ❌ 在宣传材料中把本项目名称当作主要卖点
 
 ### 域名与账号
 
-- ❌ 注册含本项目名称的域名（如 `.agentdev-official.com`、`.agentdev.io`）
+- ❌ 注册含本项目名称的域名（如 `agentdev-official.com`、`agentdev.io`）
 - ❌ 注册含本项目名称的社交账号、组织账号
 - ❌ 在应用商店、插件市场使用本项目名称作为发布者名
 
@@ -92,9 +92,9 @@
 |---|---|
 | 完全独立命名 | `Nebula` |
 | 描述性命名 + 来源说明 | `LicenseLens`（README 注明 fork 自本项目） |
-| `xxx-for-.agentdev` 形式 | `audit-tool-for-.agentdev` |
+| `xxx-for-agentdev` 形式 | `audit-tool-for-agentdev` |
 
-**不要**用：`.agentdev-community`、`.agentdev-next`、`open.agentdev` —— 这些仍然构成混淆。
+**不要**用：`agentdev-community`、`agentdev-next`、`openagentdev` —— 这些仍然构成混淆。
 
 ---
 
@@ -128,4 +128,4 @@
 
 本政策不构成对本项目名称的商标注册声明，也不构成对任何第三方权利的主张。本政策的解释权归本项目作者所有。
 
-若本政策与 [LICENSE](LICENSE) 冲突，**在代码使用层面以 LICENSE 为准** —— 本政策不限制 AGPL-3.0 授予你的任何代码权利，只约束名称与品牌的使用。
+若本政策与 [LICENSE](docs/agpl-text.md) 冲突，**在代码使用层面以 LICENSE 为准** —— 本政策不限制 AGPL-3.0 授予你的任何代码权利，只约束名称与品牌的使用。

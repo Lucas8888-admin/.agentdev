@@ -17,7 +17,7 @@
 ## Components used
 | Component | Version | Commit | License | Introduced |
 |---|---|---|---|---|
-| .agentdev | | | AGPL-3.0 | |
+| agentdev | | | AGPL-3.0 | |
 
 ## Usage
 - [ ] Internal use only

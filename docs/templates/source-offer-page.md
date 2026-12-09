@@ -10,7 +10,7 @@
 ```markdown
 ## 开源许可
 
-本服务基于 .agentdev 构建，该项目以
+本服务基于 agentdev 构建，该项目以
 [GNU Affero General Public License v3.0](<许可证链接>)
 授权。
 
@@ -35,7 +35,7 @@
 ```markdown
 ## Open Source License
 
-This service is built on .agentdev, licensed under the
+This service is built on agentdev, licensed under the
 [GNU Affero General Public License v3.0](<license link>).
 
 In accordance with AGPL-3.0 Section 13, the complete Corresponding Source

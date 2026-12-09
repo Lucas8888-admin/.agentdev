@@ -13,7 +13,7 @@ Licensee: <company>
 1.1 The mark licensed is: <project name> as a word mark in the specified form.
 
 1.2 Permitted uses are limited to:
-    (a) in the Licensee's product name in the form: <e.g. "XXX for .agentdev">;
+    (a) in the Licensee's product name in the form: <e.g. "XXX for agentdev">;
     (b) factual descriptions in marketing materials;
     (c) <other agreed uses>.
 
@@ -27,7 +27,7 @@ Licensee: <company>
     (d) sublicense the mark to third parties.
 
 2.2 The Licensee shall attribute at each use:
-    ".agentdev is a trademark of <Licensor>, used under license."
+    "agentdev is a trademark of <Licensor>, used under license."
 
 ## 3. Quality
 
@@ -69,7 +69,7 @@ Date: ________________    Date: ________________
 
 | Scenario | Needed? |
 |---|---|
-| Factual reference ("based on .agentdev") | ❌ |
+| Factual reference ("based on agentdev") | ❌ |
 | Fork, renamed and published | ❌ (and the original name must not be used) |
 | Verbatim redistribution | ❌ |
 | Project name embedded in a product name | ✅ |

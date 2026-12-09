@@ -437,7 +437,7 @@
 **依据**：[TRADEMARK.md](../TRADEMARK.md)。
 **下一步**：改名，README 注明来源。
 
-## G6. 我在 README 里写「基于 .agentdev」。
+## G6. 我在 README 里写「基于 agentdev」。
 
 **结论**：✅ 允许且鼓励。
 **依据**：事实性引用属允许范围。
